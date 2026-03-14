@@ -1,0 +1,45 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+h1{
+margin:20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.box{
+position:relative;
+overflow:hidden;
+}
+
+.box img{
+width:100%;
+transition:0.5s;
+}
+
+.box:hover img{
+transform:scale(1.2);
+}
+
+.box p{
+position:absolute;
+bottom:0;
+background:rgba(0,0,0,0.6);
+color:white;
+width:100%;
+padding:10px;
+opacity:0;
+transition:0.5s;
+}
+
+.box:hover p{
+opacity:1;
+}
